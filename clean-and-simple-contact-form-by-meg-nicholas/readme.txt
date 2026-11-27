@@ -7,7 +7,8 @@ License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl.html
 Tags: contact, form, contact form, feedback form, bootstrap
 Tested up to: 7.1
-Stable tag: 4.12.3
+Stable tag: 4.13.0
+Type: free
 
 A clean and simple contact form with flexible CSS framework support.
 
@@ -373,6 +374,10 @@ Yes it will. HOWEVER, you cannot have more than one reCAPTCHA on a page. This is
 So for example, if your 'Contact Me' page has comments below it,
 the reCAPTCHA for the contact form will be displayed correctly but not in the comments form below.
 The comments form will never validate due to no supplied reCAPTCHA code.
+
+= Where do I report security bugs found in this plugin? =
+
+Please report security bugs found in the source code of the Contact Form Clean and Simple plugin through the [Patchstack Vulnerability Disclosure Program](https://patchstack.com/database/vdp/9e5fbd20-c31e-4323-8843-387f3519829f). The Patchstack team will assist you with verification, CVE assignment, and notify the developers of this plugin.
 
 == Changelog ==
 
